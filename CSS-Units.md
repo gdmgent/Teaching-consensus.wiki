@@ -26,6 +26,7 @@ The question we should ask ourselves here is: should the value grow, when the us
 If yes then we should use `rem`, if not we should use `px`.
 ### White space: horizontal padding 
 If the user makes the default font-size bigger, then chances are that less words will fit on their mobile screen. Therefor, we shouldn't make the problem worse by adding more horizontal spacing between the edge of the screen en the content.
+
 :red_circle: Don't use pixels
 ```css
 .layout-container {
